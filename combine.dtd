@@ -1,0 +1,4 @@
+<!ENTITY % start "<![CDATA[">
+<!ENTITY % end "]]>">
+<!ENTITY % file SYSTEM "https://internal.websec.cs.uni-paderborn.de/second">
+<!ENTITY all "%start;%file;%end;">
